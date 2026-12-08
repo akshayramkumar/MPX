@@ -23,7 +23,7 @@ class UsgsFeed implements QuakeFeed {
       throw const FormatException('Could not read the USGS feed');
     }
 
-    // parse the full feed off the UI isolate on native platforms
+    // parse off the ui isolate on native
     return compute(parseQuakes, response.bodyBytes);
   }
 }
@@ -74,7 +74,7 @@ List<Quake> parseQuakes(Uint8List bytes) {
   return quakes;
 }
 
-// these scenarios are only available with --dart-define=DEMO=true
+// fake feed for recording the error and empty states
 class DemoFeed implements QuakeFeed {
   DemoFeed(this.scenario);
 

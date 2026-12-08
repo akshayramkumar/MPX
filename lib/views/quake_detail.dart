@@ -135,7 +135,7 @@ class _Event extends StatelessWidget {
                   ),
                 ),
                 const SizedBox(height: 12),
-                // the bar fills when this event becomes the active page
+                // fill the bar as each event comes into view
                 TweenAnimationBuilder<double>(
                   duration: reducedMotion
                       ? Duration.zero

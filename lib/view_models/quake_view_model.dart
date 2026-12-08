@@ -56,7 +56,7 @@ class QuakeViewModel extends ChangeNotifier {
     List<Quake>? quakes,
     double? minimumMagnitude,
   }) {
-    // a request can finish after the screen has been closed
+    // a request might finish after the view closes
     if (_disposed) return;
     _state = QuakeState(
       status: status,
