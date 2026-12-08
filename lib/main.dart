@@ -15,7 +15,6 @@ void main() {
 
 class QuakeLog extends StatelessWidget {
   const QuakeLog({super.key, required this.feed, this.demo = false});
-
   final QuakeFeed feed;
   final bool demo;
 
